@@ -1,0 +1,10 @@
+{
+  "name": "Thriving Centre — Youth Opportunities & Community Hub",
+  "description": "Mobile-first youth opportunities finder, community resource map, anonymous area youth counts, outreach gap analysis, and multi-device sync hub.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
